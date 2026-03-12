@@ -1,0 +1,292 @@
+{
+  "id": "setor-imobiliario-2025",
+  "template": "magazine",
+  "cores": {
+    "primaria": "#6B9F7F",
+    "secundaria": "#3D5A47", 
+    "acento": "#9AC484"
+  },
+  
+  "hero": {
+    "imagem": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=2000&auto=format&fit=crop",
+    "categoria": "Consumo",
+    "titulo": "Setor Imobiliário 2025",
+    "subtitulo": "Intenção de compra e o sonho da casa própria entre os baianos",
+    "data": "Setembro 2025",
+    "autor": "Pipa Pesquisas"
+  },
+  
+  "contexto": {
+    "titulo": "O Cenário em 2025",
+    "texto": "A capital baiana se consolidou como uma das principais cidades de investimento no mercado imobiliário. Segundo o índice FipeZAP, Salvador foi a segunda capital brasileira com maior valorização de imóveis em 2024, com preços aumentando 16,38% em comparação ao ano anterior, ficando atrás apenas de Curitiba (18%). O mercado apresentou valorização média de 12,7% entre abril de 2024 e abril de 2025, conforme Ademi-BA. Em julho de 2025, as vendas mostraram bom desempenho, passando de 460 unidades em junho para 483 em julho."
+  },
+  
+  "metodologia": {
+    "resumo": "Pesquisa Quantitativa aplicada em campo presencial em setembro de 2025",
+    "itens": [
+      { "icone": "fas fa-users", "texto": "299 entrevistados em Salvador" },
+      { "icone": "fas fa-calendar-alt", "texto": "Realizada em setembro de 2025" }
+    ]
+  },
+  
+  "amostra": {
+    "total": 299,
+    "distribuicao": {
+      "genero": {
+        "Feminino": "52%",
+        "Masculino": "48%"
+      },
+      "idade": [
+        { "faixa": "18-24 anos", "percentual": 1 },
+        { "faixa": "25-34 anos", "percentual": 7 },
+        { "faixa": "35-49 anos", "percentual": 29 },
+        { "faixa": "50-59 anos", "percentual": 25 },
+        { "faixa": "60+ anos", "percentual": 39 }
+      ],
+      "classe_social": [
+        { "classe": "AB", "percentual": 51},
+        { "classe": "C", "percentual": 33},
+        { "classe": "DE", "percentual": 6 },
+        { "classe": "Sem Renda", "percentual": 9 }
+      ]
+    }
+  },
+  
+  "blocos": [
+    {
+      "tipo": "texto_puro",
+      "texto": "O segmento de **alto padrão (luxo)** ganhou força, saltando de 1,4% para **7% dos lançamentos** e de 1% para **6% das vendas**, impulsionado por demanda por imóveis exclusivos, seguros e com alto potencial de valorização. Em paralelo, o **Minha Casa Minha Vida** liderou os lançamentos com **39%**, seguido dos imóveis compactos (33%), mostrando diversidade na oferta."
+    },
+    
+    {
+      "tipo": "caixa_destaque",
+      "texto": "<div style=\"text-align:center;\"><h3 style=\"margin:0 0 12px;\">Bairros Mais Vendidos no Mês de Julho/2025</h3><p style=\"margin:0;\">Pituba (27,9%)<br>Armação (10,5%)<br>Piatã (10,5%)</p></div>",
+      "autor": "<a href='https://ademi-ba.com.br/noticia/panorama-do-mercado-imobiliario-baiano-com-base-em-nova-pesquisa-ademi-ba/'>Ademi-BA</a>"
+    },
+    
+    {
+      "tipo": "faixa_destaque",
+      "icone": "fas fa-home",
+      "texto": "O lar é um refúgio que a maioria divide com a família"
+    },
+    
+    {
+      "tipo": "grafico_pizza",
+      "titulo": "Quantas Pessoas Moram na Residência",
+      "dados": [
+        { "label": "2 pessoas", "valor": 34, "cor":"hsl(291, 4%, 63%)" },
+        { "label": "3 pessoas", "valor": 24, "cor": "#6F9E85" },
+        { "label": "4+ pessoas", "valor": 30, "cor": "#2F4F3E" },
+        { "label": "Sozinho", "valor": 11, "cor": "#3CB371" }
+      ]
+    },
+    
+    {
+      "tipo": "texto_com_destaque_lateral",
+      "titulo": "A maioria dos baianos já realizou o sonho da casa própria",
+      "texto_principal": "63% são donos do seu próprio imóvel, e destes, impressionantes 85% já estão com o imóvel quitado. Isso demonstra estabilidade e segurança financeira entre os respondentes da pesquisa.",
+      "destaques": [
+        { "numero": "63%", "texto": "São donos do seu próprio imóvel", "cor": "#6B9F7F" },
+        { "numero": "85%", "texto": "Já estão com seu imóvel quitado", "cor": "#3D5A47" }
+      ]
+    },
+    
+    {
+      "tipo": "lista_com_barras",
+      "titulo": "O que tem na casa dos baianos?",
+      "dados": [
+        { "item": "Minha casa tem banheiro", "concordam": 99, "discordam": 1 },
+        { "item": "Minha casa tem quarto", "concordam": 99, "discordam": 1 },
+        { "item": "Minha casa tem cozinha", "concordam": 98, "discordam": 2 },
+        { "item": "Minha casa é meu lugar favorito", "concordam": 95, "discordam": 5 },
+        { "item": "Um dos meus sonhos é ter uma casa própria", "concordam": 82, "discordam": 18 },
+        { "item": "Minha casa tem área de serviço", "concordam": 80, "discordam": 20 },
+        { "item": "Minha casa é onde passo a maior parte do meu tempo", "concordam": 79, "discordam": 21 },
+        { "item": "Minha casa tem sala de estar", "concordam": 78, "discordam": 22 },
+        { "item": "Minha casa tem varanda", "concordam": 64, "discordam": 36 },
+        { "item": "Minha casa tem garagem", "concordam": 64, "discordam": 36 },
+        { "item": "Moro em casa", "concordam": 62, "discordam": 38 },
+        { "item": "Minha casa tem suíte", "concordam": 54, "discordam": 46 },
+        { "item": "Moro em apartamento", "concordam": 51, "discordam": 49 },
+        { "item": "Minha casa tem quintal ou área externa", "concordam": 51, "discordam": 49 },
+        { "item": "Minha casa tem escritório", "concordam": 26, "discordam": 74 }
+      ]
+    },
+    
+    {
+      "tipo": "texto_puro",
+      "texto": "Ter uma casa própria, uma profissão e estabilidade financeira são coisas **muito mais importantes** do que casar e ter filhos. Esta é a nova ordem de prioridades dos baianos entrevistados."
+    },
+    
+    {
+      "tipo": "grafico_barras_empilhadas",
+      "titulo": "O que é mais importante na vida?",
+      "legenda": ["Detratores", "Neutros", "Promotores"],
+      "cores": ["#2C4A38", "#5A7A66", "#9AC484"],
+      "dados": [
+        { "item": "Ter casa própria", "valores": [3, 5, 92] },
+        { "item": "Ter uma profissão", "valores": [3, 3, 94] },
+        { "item": "Ter estabilidade financeira", "valores": [4, 3, 94] },
+        { "item": "Ter uma família", "valores": [9, 4, 87] },
+        { "item": "Ter plano de saúde", "valores": [10, 5, 86] },
+        { "item": "Ter uma religião", "valores": [21, 12, 67] },
+        { "item": "Ter um negócio próprio", "valores": [29, 19, 52] },
+        { "item": "Ter um carro", "valores": [22, 17, 61] },
+        { "item": "Ter filhos", "valores": [33, 6, 60] },
+        { "item": "Casar", "valores": [48, 11, 42] }
+      ]
+    },
+    
+    {
+      "tipo": "layout_imagem_texto",
+      "imagem": "https://images.unsplash.com/photo-1554995207-c18c203602cb?q=80&w=1200&auto=format&fit=crop",
+      "titulo": "Mesmo amando a casa, a busca por algo novo está no horizonte",
+      "texto": "A satisfação com o imóvel é alta, com média de **9 em uma escala de 0 a 10**. No entanto, **5 a cada 10** entrevistados se mudariam do bairro e **49%** consideram mudar de imóvel nos próximos dois anos.",
+      "posicao_imagem": "direita"
+    },
+    
+    {
+      "tipo": "grid_cards",
+      "titulo": "Principais Motivos para Mudança de Imóvel",
+      "cards": [
+        { "numero": "42%", "texto": "Projetos pessoais", "cor": "#3D5A47" },
+        { "numero": "18%", "texto": "Desejo de mudança (bairro/cidade)", "cor": "#3D5A47" },
+        { "numero": "16%", "texto": "Características do imóvel", "cor": "#3D5A47" },
+        { "numero": "8%", "texto": "Má localização / Não gosto do bairro", "cor": "#3D5A47" },
+        { "numero": "8%", "texto": "Preço alto", "cor": "#3D5A47" },
+        { "numero": "5%", "texto": "Final de contrato / Casa à venda", "cor": "#3D5A47" },
+        { "numero": "30%", "texto": "Outros motivos", "cor": "#9AC484" }
+      ]
+    },
+    
+    {
+      "tipo": "faixa_destaque",
+      "icone": "fas fa-key",
+      "texto": "36% pretendem comprar um imóvel nos próximos dois anos, <br> enquanto apenas 6% pretendem alugar. Ainda assim, 4 a cada 10 estão indecisos"
+  
+    },
+    
+    {
+      "tipo": "texto_puro",
+      "texto": "A compra do imóvel continua sendo a **principal meta para o futuro**, superando amplamente o aluguel. O desejo se transforma em planejamento: **5 a cada 10 entrevistados** já se preparam financeiramente para a realização da compra."
+    },
+    
+    {
+      "tipo": "comparacao",
+      "titulo": "Preferência: Novo vs Usado",
+      "items": [
+        { "titulo": "Imóvel Novo", "numero": "44%", "descricao": "Preferem comprar imóveis novos, direto da construtora" },
+        { "titulo": "Imóvel Usado", "numero": "56%", "descricao": "Garantem a preferência - mais acessíveis e em bairros consolidados" }
+      ]
+    },
+    
+    {
+      "tipo": "grafico_barras_horizontal",
+      "titulo": "Construtoras Mais Consideradas para Compra",
+      "dados": [
+        { "label": "MRV", "valor": 31 },
+        { "label": "Tenda", "valor": 23 },
+        { "label": "Moura Dubeux", "valor": 19 },
+        { "label": "Costa Andrade Construtora", "valor": 13 },
+        { "label": "BRF Construtora", "valor": 7 },
+        { "label": "Santa Helena Construtora", "valor": 7 },
+        { "label": "Stanza", "valor": 5 },
+        { "label": "JVF Empreendimentos", "valor": 5 },
+        { "label": "Project Empreendimentos", "valor": 4 },
+        { "label": "JVB Construtora", "valor": 4 },
+        { "label": "PAVNORTE Construtora", "valor": 2 },
+        { "label": "Construtora Kazza", "valor": 1},
+        { "label": "Outros", "valor": 52 }
+      ]
+    },
+
+    {
+      "tipo": "faixa_destaque",
+      "icone": "fas fa-money-bill",
+      "texto": "Financiamento é a Porta de Entrada Para Compra do Imóvel",
+      "cor": "#27AE60"
+    },
+    
+     {
+      "tipo": "grafico_barras_horizontal",
+      "titulo": "Orçamento Disponível para Compra",
+      "dados": [
+        { "label": "Até R$ 50 mil", "valor": 13 },
+        { "label": "Entre R$51 a R$ 100 mil", "valor": 21 },
+        { "label": "Entre R$ 101 a R$ 300 mil", "valor": 31 },
+        { "label": "Entre R$ 301 a R$ 500 mil", "valor": 19 },
+        { "label": "Entre R$ 501 a R$ 700 mil", "valor": 10 },
+        { "label": "Acima de R$ 700 mil", "valor": 6 }
+      ]
+    },
+    
+    
+    
+    {
+      "tipo": "grafico_colunas",
+      "titulo": "Quanto pode pagar de parcela mensal?",
+      "dados": [
+        { "label": "Até R$ 1.000", "valor": 46, "cor": "#6B9F7F" },
+        { "label": "R$ 1.000 a R$ 2.000", "valor": 33, "cor": "#3D5A47" },
+        { "label": "R$ 2.000 a R$ 3.000", "valor": 18, "cor": "#9AC484" },
+        { "label": "R$ 3.000 a R$ 4.000", "valor": 2, "cor": "#A3C1AD" },
+        { "label": "Acima de R$ 4.000", "valor": 8, "cor": "#4E7D6C" }
+      ]
+    },
+    
+    {
+      "tipo": "texto_puro",
+      "texto": "O custo da parcela é **prioridade absoluta**: 46% dos futuros compradores buscam mensalidades de até R$ 1.000, e 76% querem pagar no máximo R$ 2.000 mensais."
+    },
+    
+    {
+      "tipo": "grafico_barras_horizontal",
+      "titulo": "Por Que Comprar um Imóvel?",
+      "dados": [
+        { "label": "É um sonho antigo", "valor": 23 },
+        { "label": "Sair do aluguel", "valor": 21 },
+        { "label": "Investimento", "valor": 19 },
+        { "label": "Mudança de cidade/bairro", "valor": 18 },
+        { "label": "Trocar por um imóvel maior", "valor": 14 },
+        { "label": "Aproveitar oportunidade de mercado", "valor": 9 },
+        { "label": "Trocar por um imóvel menor", "valor": 8 },
+        { "label": "Separação/Divórcio", "valor": 3 },
+        { "label": "Casamento/União", "valor": 1 },
+        { "label": "Outros", "valor": 13 }
+      ]
+    },
+    
+    {
+      "tipo": "texto_puro",
+      "texto": "A compra do imóvel é guiada pela **segurança de sair do aluguel** (21%) e a **realização de um sonho antigo** (23%). Investimento aparece em terceiro lugar (19%), mostrando que os baianos veem o imóvel tanto como lar quanto como ativo financeiro."
+    },
+    
+    {
+      "tipo": "grafico_barras_horizontal",
+      "titulo": "Por Que NÃO Comprar? Obstáculos dos Que Pretendem Alugar",
+      "dados": [
+        { "label": "Falta de dinheiro/recursos financeiros", "valor": 50 },
+        { "label": "Renda insuficiente para financiar", "valor": 33 },
+        { "label": "Juros altos/condições desfavoráveis", "valor": 17 },
+        { "label": "Instabilidade econômica no país", "valor": 17 },
+        { "label": "Preferência por continuar no aluguel", "valor": 11 },
+        { "label": "Prioridade em outros investimentos", "valor": 6 },
+        { "label": "Insegurança sobre estabilidade no emprego/renda", "valor": 6 },
+        { "label": "Outros motivos", "valor": 11 }
+      ]
+    },
+    
+    {
+      "tipo": "caixa_destaque",
+      "texto": "Depósito caução é a forma mais utilizada para garantir o aluguel (44%), seguido por fiador (11%) e seguro (11%)"
+    },
+    
+    {
+  "tipo": "citacao",
+  "texto": "A valorização de 12,7% no último ano coloca Salvador como um dos mercados mais promissores do Brasil. O sonho da casa própria nunca esteve tão próximo para tantos baianos.",
+  "autor": "<a href='https://ademi-ba.com.br/noticia/panorama-do-mercado-imobiliario-baiano-com-base-em-nova-pesquisa-ademi-ba/'>Ademi-BA</a>"
+}
+      
+  
+  ]
+}
